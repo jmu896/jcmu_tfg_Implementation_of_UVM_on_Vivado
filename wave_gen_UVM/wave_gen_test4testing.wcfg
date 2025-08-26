@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="wave_gen_tb_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="std" />
+            <top_module name="uvm_pkg" />
+            <top_module name="wave_gen_clk_agent_pkg" />
+            <top_module name="wave_gen_clk_seq_list" />
+            <top_module name="wave_gen_env_pkg" />
+            <top_module name="wave_gen_in_agent_pkg" />
+            <top_module name="wave_gen_in_seq_list" />
+            <top_module name="wave_gen_out_agent_pkg" />
+            <top_module name="wave_gen_tb_top" />
+            <top_module name="wave_gen_test_list" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="382.731833 us"></ZoomStartTime>
+      <ZoomEndTime time="1,148.731834 us"></ZoomEndTime>
+      <Cursor1Time time="622.731833 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="166"></NameColumnWidth>
+      <ValueColumnWidth column_width="137"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="56" />
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_clk_intf/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_clk_intf/freq_hz" type="array">
+      <obj_property name="ElementShortName">freq_hz[31:0]</obj_property>
+      <obj_property name="ObjectShortName">freq_hz[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_out_intf/o_tdataI" type="array">
+      <obj_property name="ElementShortName">o_tdataI[15:0]</obj_property>
+      <obj_property name="ObjectShortName">o_tdataI[15:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">110</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="AnalogYRangeMin">0.000000</obj_property>
+      <obj_property name="AnalogYRRangeMax">0.000000</obj_property>
+      <obj_property name="AnalogInterpolation">ANALOG_INTERPOLATION_HOLD</obj_property>
+      <obj_property name="AnalogOffscale">ANALOG_OFFSCALE_HIDE</obj_property>
+      <obj_property name="AnalogHorizLine">0.000000</obj_property>
+      <obj_property name="AnalogYRangeType">ANALOG_YRANGETYPE_AUTO</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_out_intf/o_tdataQ" type="array">
+      <obj_property name="ElementShortName">o_tdataQ[15:0]</obj_property>
+      <obj_property name="ObjectShortName">o_tdataQ[15:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">110</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="AnalogYRangeMin">0.000000</obj_property>
+      <obj_property name="AnalogYRRangeMax">0.000000</obj_property>
+      <obj_property name="AnalogInterpolation">ANALOG_INTERPOLATION_HOLD</obj_property>
+      <obj_property name="AnalogOffscale">ANALOG_OFFSCALE_HIDE</obj_property>
+      <obj_property name="AnalogHorizLine">0.000000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/o_tdataI" type="array">
+      <obj_property name="ElementShortName">o_tdataI[15:0]</obj_property>
+      <obj_property name="ObjectShortName">o_tdataI[15:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">110</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="AnalogYRangeMin">0.000000</obj_property>
+      <obj_property name="AnalogYRRangeMax">0.000000</obj_property>
+      <obj_property name="AnalogInterpolation">ANALOG_INTERPOLATION_HOLD</obj_property>
+      <obj_property name="AnalogOffscale">ANALOG_OFFSCALE_HIDE</obj_property>
+      <obj_property name="AnalogHorizLine">0.000000</obj_property>
+      <obj_property name="AnalogYRangeType">ANALOG_YRANGETYPE_AUTO</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/o_tdataQ" type="array">
+      <obj_property name="ElementShortName">o_tdataQ[15:0]</obj_property>
+      <obj_property name="ObjectShortName">o_tdataQ[15:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">110</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="AnalogYRangeMin">0.000000</obj_property>
+      <obj_property name="AnalogYRRangeMax">0.000000</obj_property>
+      <obj_property name="AnalogInterpolation">ANALOG_INTERPOLATION_HOLD</obj_property>
+      <obj_property name="AnalogOffscale">ANALOG_OFFSCALE_HIDE</obj_property>
+      <obj_property name="AnalogHorizLine">0.000000</obj_property>
+      <obj_property name="AnalogYRangeType">ANALOG_YRANGETYPE_AUTO</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_out_intf/system_ready" type="logic">
+      <obj_property name="ElementShortName">system_ready</obj_property>
+      <obj_property name="ObjectShortName">system_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/system_ready" type="logic">
+      <obj_property name="ElementShortName">system_ready</obj_property>
+      <obj_property name="ObjectShortName">system_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/gain_percent" type="array">
+      <obj_property name="ElementShortName">gain_percent[7:0]</obj_property>
+      <obj_property name="ObjectShortName">gain_percent[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/gain_percent" type="array">
+      <obj_property name="ElementShortName">gain_percent[7:0]</obj_property>
+      <obj_property name="ObjectShortName">gain_percent[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_out_intf/o_tvalid" type="logic">
+      <obj_property name="ElementShortName">o_tvalid</obj_property>
+      <obj_property name="ObjectShortName">o_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/o_tvalid" type="logic">
+      <obj_property name="ElementShortName">o_tvalid</obj_property>
+      <obj_property name="ObjectShortName">o_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/sClk" type="logic">
+      <obj_property name="ElementShortName">sClk</obj_property>
+      <obj_property name="ObjectShortName">sClk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/sClk" type="logic">
+      <obj_property name="ElementShortName">sClk</obj_property>
+      <obj_property name="ObjectShortName">sClk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/sRun" type="logic">
+      <obj_property name="ElementShortName">sRun</obj_property>
+      <obj_property name="ObjectShortName">sRun</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/sRun" type="logic">
+      <obj_property name="ElementShortName">sRun</obj_property>
+      <obj_property name="ObjectShortName">sRun</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/vita_time" type="array">
+      <obj_property name="ElementShortName">vita_time[63:0]</obj_property>
+      <obj_property name="ObjectShortName">vita_time[63:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/vita_time" type="array">
+      <obj_property name="ElementShortName">vita_time[63:0]</obj_property>
+      <obj_property name="ObjectShortName">vita_time[63:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/vita_time_trigger" type="array">
+      <obj_property name="ElementShortName">vita_time_trigger[63:0]</obj_property>
+      <obj_property name="ObjectShortName">vita_time_trigger[63:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/vita_time_trigger" type="array">
+      <obj_property name="ElementShortName">vita_time_trigger[63:0]</obj_property>
+      <obj_property name="ObjectShortName">vita_time_trigger[63:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/len_PRI" type="array">
+      <obj_property name="ElementShortName">len_PRI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">len_PRI[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/len_PRI" type="array">
+      <obj_property name="ElementShortName">len_PRI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">len_PRI[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/duration_wave" type="array">
+      <obj_property name="ElementShortName">duration_wave[31:0]</obj_property>
+      <obj_property name="ObjectShortName">duration_wave[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/duration_wave" type="array">
+      <obj_property name="ElementShortName">duration_wave[31:0]</obj_property>
+      <obj_property name="ObjectShortName">duration_wave[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/type_wave" type="array">
+      <obj_property name="ElementShortName">type_wave[2:0]</obj_property>
+      <obj_property name="ObjectShortName">type_wave[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/type_wave" type="array">
+      <obj_property name="ElementShortName">type_wave[2:0]</obj_property>
+      <obj_property name="ObjectShortName">type_wave[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/bandwidth" type="array">
+      <obj_property name="ElementShortName">bandwidth[31:0]</obj_property>
+      <obj_property name="ObjectShortName">bandwidth[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/bandwidth" type="array">
+      <obj_property name="ElementShortName">bandwidth[31:0]</obj_property>
+      <obj_property name="ObjectShortName">bandwidth[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/f_signal" type="array">
+      <obj_property name="ElementShortName">f_signal[31:0]</obj_property>
+      <obj_property name="ObjectShortName">f_signal[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/f_signal" type="array">
+      <obj_property name="ElementShortName">f_signal[31:0]</obj_property>
+      <obj_property name="ObjectShortName">f_signal[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/t_ramp" type="array">
+      <obj_property name="ElementShortName">t_ramp[31:0]</obj_property>
+      <obj_property name="ObjectShortName">t_ramp[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/t_ramp" type="array">
+      <obj_property name="ElementShortName">t_ramp[31:0]</obj_property>
+      <obj_property name="ObjectShortName">t_ramp[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_in_intf/f_sample" type="array">
+      <obj_property name="ElementShortName">f_sample[31:0]</obj_property>
+      <obj_property name="ObjectShortName">f_sample[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model_intf/f_sample" type="array">
+      <obj_property name="ElementShortName">f_sample[31:0]</obj_property>
+      <obj_property name="ObjectShortName">f_sample[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/generador/estado_actual" type="array">
+      <obj_property name="ElementShortName">estado_actual[1:0]</obj_property>
+      <obj_property name="ObjectShortName">estado_actual[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/generador/next_phase_ramp" type="array">
+      <obj_property name="ElementShortName">next_phase_ramp[31:0]</obj_property>
+      <obj_property name="ObjectShortName">next_phase_ramp[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/generador/valid" type="logic">
+      <obj_property name="ElementShortName">valid</obj_property>
+      <obj_property name="ObjectShortName">valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/generador/temporizador1" type="array">
+      <obj_property name="ElementShortName">temporizador1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">temporizador1[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/fifo_inst/prog_full" type="logic">
+      <obj_property name="ElementShortName">prog_full</obj_property>
+      <obj_property name="ObjectShortName">prog_full</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/fifo_inst/s_axis_aresetn" type="logic">
+      <obj_property name="ElementShortName">s_axis_aresetn</obj_property>
+      <obj_property name="ObjectShortName">s_axis_aresetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/fifo_inst/s_axis_aclk" type="logic">
+      <obj_property name="ElementShortName">s_axis_aclk</obj_property>
+      <obj_property name="ObjectShortName">s_axis_aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/fifo_inst/s_axis_tvalid" type="logic">
+      <obj_property name="ElementShortName">s_axis_tvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/fifo_inst/s_axis_tready" type="logic">
+      <obj_property name="ElementShortName">s_axis_tready</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/fifo_inst/s_axis_tdata" type="array">
+      <obj_property name="ElementShortName">s_axis_tdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tdata[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/fifo_inst/m_axis_tvalid" type="logic">
+      <obj_property name="ElementShortName">m_axis_tvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/fifo_inst/m_axis_tready" type="logic">
+      <obj_property name="ElementShortName">m_axis_tready</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/fifo_inst/m_axis_tdata" type="array">
+      <obj_property name="ElementShortName">m_axis_tdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_axis_tdata[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/generador/I_s" type="array">
+      <obj_property name="ElementShortName">I_s[15:0]</obj_property>
+      <obj_property name="ObjectShortName">I_s[15:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="AnalogYRangeMin">-15510.1</obj_property>
+      <obj_property name="AnalogYRRangeMax">17254.9</obj_property>
+      <obj_property name="AnalogInterpolation">ANALOG_INTERPOLATION_HOLD</obj_property>
+      <obj_property name="AnalogOffscale">ANALOG_OFFSCALE_HIDE</obj_property>
+      <obj_property name="AnalogHorizLine">0.000000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/generador/Q_s" type="array">
+      <obj_property name="ElementShortName">Q_s[15:0]</obj_property>
+      <obj_property name="ObjectShortName">Q_s[15:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="AnalogYRangeMin">-10488.100000</obj_property>
+      <obj_property name="AnalogYRRangeMax">135219.000000</obj_property>
+      <obj_property name="AnalogInterpolation">ANALOG_INTERPOLATION_HOLD</obj_property>
+      <obj_property name="AnalogOffscale">ANALOG_OFFSCALE_HIDE</obj_property>
+      <obj_property name="AnalogHorizLine">0.000000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model/auxSinQ" type="other">
+      <obj_property name="ElementShortName">auxSinQ</obj_property>
+      <obj_property name="ObjectShortName">auxSinQ</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/wave_gen_ref_model/auxCosI" type="other">
+      <obj_property name="ElementShortName">auxCosI</obj_property>
+      <obj_property name="ObjectShortName">auxCosI</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/tiempos/run_stop" type="logic">
+      <obj_property name="ElementShortName">run_stop</obj_property>
+      <obj_property name="ObjectShortName">run_stop</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/tiempos/run_SPL" type="logic">
+      <obj_property name="ElementShortName">run_SPL</obj_property>
+      <obj_property name="ObjectShortName">run_SPL</obj_property>
+   </wvobject>
+   <wvobject fp_name="/wave_gen_tb_top/realMod/tiempos/triggered" type="logic">
+      <obj_property name="ElementShortName">triggered</obj_property>
+      <obj_property name="ObjectShortName">triggered</obj_property>
+   </wvobject>
+</wave_config>

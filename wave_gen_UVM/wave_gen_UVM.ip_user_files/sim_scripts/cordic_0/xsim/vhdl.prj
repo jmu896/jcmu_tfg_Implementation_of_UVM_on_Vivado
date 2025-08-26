@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../../../uvm_srcs/mod_real/ip/cordic_0/sim/cordic_0.vhd" \
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,68 @@
+// Lo unico que necesita el agent_out
+`ifndef WAVE_GEN_OUT_MONITOR 
+`define WAVE_GEN_OUT_MONITOR
+
+
+class wave_gen_out_monitor extends uvm_monitor;
+ 
+  ///////////////////////////////////////////////////////////////////////////////
+  // Declaration of Virtual interface
+  ///////////////////////////////////////////////////////////////////////////////
+  virtual wave_gen_out_interface vif;
+  ///////////////////////////////////////////////////////////////////////////////
+  // Declaration of Analysis ports and exports 
+  ///////////////////////////////////////////////////////////////////////////////
+  uvm_analysis_port #(wave_gen_out_transaction) mon2sb_port; // puerto de analisis a scoreboard
+  ///////////////////////////////////////////////////////////////////////////////
+  // Declaration of transaction item 
+  ///////////////////////////////////////////////////////////////////////////////
+  wave_gen_out_transaction act_trans;
+  ///////////////////////////////////////////////////////////////////////////////
+  // Declaration of component  utils 
+  ///////////////////////////////////////////////////////////////////////////////
+  `uvm_component_utils(wave_gen_out_monitor)
+  ///////////////////////////////////////////////////////////////////////////////
+  // Method name : new 
+  // Description : constructor
+  ///////////////////////////////////////////////////////////////////////////////
+  function new (string name, uvm_component parent);
+    super.new(name, parent);
+    act_trans = new();
+    mon2sb_port = new("mon2sb_port", this);
+  endfunction : new
+  ///////////////////////////////////////////////////////////////////////////////
+  // Method name : build_phase 
+  // Description : construct the components
+  ///////////////////////////////////////////////////////////////////////////////
+  function void build_phase(uvm_phase phase);
+    super.build_phase(phase);
+    if(!uvm_config_db#(virtual wave_gen_out_interface)::get(this, "", "intf_out", vif))
+       `uvm_fatal("NOVIF",{"virtual interface must be set for: ",get_full_name(),".vif"});
+  endfunction: build_phase
+  ///////////////////////////////////////////////////////////////////////////////
+  // Method name : run_phase 
+  // Description : Extract the info from DUT via interface 
+  ///////////////////////////////////////////////////////////////////////////////
+  virtual task run_phase(uvm_phase phase);
+    forever begin
+      collect_trans();
+      mon2sb_port.write(act_trans);
+    end
+  endtask : run_phase
+  ///////////////////////////////////////////////////////////////////////////////
+  // Method name : collect_actual_trans 
+  // Description : run task for collecting wave generation out transactions
+  ///////////////////////////////////////////////////////////////////////////////
+  task collect_trans();
+    @(vif.rc_cb);
+      act_trans.o_tdataI = vif.rc_cb.o_tdataI;
+      act_trans.o_tdataQ = vif.rc_cb.o_tdataQ;
+      act_trans.o_tvalid = vif.rc_cb.o_tvalid;
+      act_trans.system_ready = vif.rc_cb.system_ready;
+   // `uvm_info(get_full_name(),$sformatf("TRANSACTION FROM MONITOR"),UVM_LOW);
+   //   act_trans.print();
+  endtask
+
+endclass : wave_gen_out_monitor
+
+`endif
